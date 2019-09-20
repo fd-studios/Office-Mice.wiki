@@ -48,20 +48,35 @@ based on office floor
 tile based system would make it easiest for path finding algorithms and general sizing
 
 ## hud
-* mini map
+* mini map: walls and mice
 * score
 
 ## scoring
 * hit on mouse
 * item pick ups
 
+## items
+* cold brew: speed up player (also speed up mice?)
+* snacks: pure points or also health boost (potentially also boosts mice size)
+    * cake: full health
+* ammo (do we have ammo?)
+
+
 ## game play
 player spawned on map (center?, random?)
 
 mice spawn
 
-mice scurry (to player, random, to items?)
+Possible mice scurry logic:
+* random / weighted random
+* path finding to items
+* path finding to player
+* away from player?
 
 items spawn
 
-mice spawn increase over time
+Possible difficulty escalation over time:
+* mice spawn increase
+* mice speed increase
+* mice target player more aggressively
+* less ammo drops
